@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0a0a1a;
+  color: #fff;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 700px;
+}
+
+h1 {
+  text-align: center;
+  color: #ff0;
+  font-size: 2.4rem;
+  letter-spacing: 3px;
+  margin-bottom: 6px;
+  text-shadow: 0 0 12px #ff0;
+}
+
+.subtitle {
+  text-align: center;
+  color: #aaa;
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+}
+
+.table-wrapper {
+  background: #12122b;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #2a2a4a;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #1a1a3a;
+  padding: 16px 12px;
+  text-align: left;
+  color: #ff0;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+td {
+  padding: 14px 12px;
+  border-top: 1px solid #222244;
+}
+
+tr:hover td {
+  background: #1a1a35;
+}
+
+.rank {
+  font-weight: bold;
+  color: #ff0;
+  width: 70px;
+}
+
+.name {
+  font-weight: 500;
+}
+
+.score {
+  color: #0f0;
+  font-weight: 600;
+}
+
+.loading {
+  text-align: center;
+  color: #888;
+  padding: 40px !important;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 20px;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* Top 3 colors */
+tr:nth-child(1) .rank { color: #ffd700; }
+tr:nth-child(2) .rank { color: #c0c0c0; }
+tr:nth-child(3) .rank { color: #cd7f32; }

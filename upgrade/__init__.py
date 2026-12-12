@@ -1,0 +1,1 @@
+from helpers.load.types.customization_catalogs.load_upgrades_jsons import load_catalog

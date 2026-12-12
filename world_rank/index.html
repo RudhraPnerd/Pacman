@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pac-Man World Rank</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>PAC-MAN WORLD RANK</h1>
+    <p class="subtitle">Top 20 Players</p>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Rank</th>
+            <th>Name</th>
+            <th>Wins</th>
+            <th>High Score</th>
+          </tr>
+        </thead>
+        <tbody id="leaderboard-body">
+          <tr>
+            <td colspan="4" class="loading">Loading...</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="footer">Updated in real time</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

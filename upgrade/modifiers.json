@@ -1,0 +1,8 @@
+{
+  "extra_lives": 0,
+  "frightened_multiplier": 1.0,
+  "ghost_score_multiplier": 1.0,
+  "pacman_speed_multiplier": 1.0,
+  "ghost_speed_multiplier": 1.0,
+  "start_powered": false
+}

@@ -1,0 +1,57 @@
+{
+  "skins": {
+    "classic": {
+      "name": "Classic",
+      "description": "Original yellow Pac-Man",
+      "cost": 0,
+      "color": [255, 255, 0]
+    },
+    "red": {
+      "name": "Red",
+      "description": "Fierce red Pac-Man",
+      "cost": 60,
+      "color": [255, 60, 60]
+    },
+    "blue": {
+      "name": "Blue",
+      "description": "Cool blue Pac-Man",
+      "cost": 60,
+      "color": [60, 140, 255]
+    },
+    "green": {
+      "name": "Green",
+      "description": "Fresh green Pac-Man",
+      "cost": 60,
+      "color": [60, 220, 100]
+    },
+    "pink": {
+      "name": "Pink",
+      "description": "Cute pink Pac-Man",
+      "cost": 70,
+      "color": [255, 120, 200]
+    },
+    "gold": {
+      "name": "Gold",
+      "description": "Shiny gold Pac-Man",
+      "cost": 120,
+      "color": [255, 200, 50]
+    }
+  },
+  "trails": {
+    "none": {
+      "name": "No Trail",
+      "description": "Clean look",
+      "cost": 0
+    },
+    "ghost": {
+      "name": "Ghost Trail",
+      "description": "Leaves a fading trail",
+      "cost": 80
+    },
+    "sparkle": {
+      "name": "Sparkle Trail",
+      "description": "Sparkles follow you",
+      "cost": 100
+    }
+  }
+}

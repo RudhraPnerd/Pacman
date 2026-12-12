@@ -1,0 +1,56 @@
+{
+  "classic": {
+    "name": "Classic",
+    "description": "Original Pac-Man look",
+    "cost": 0,
+    "background": [0, 0, 0],
+    "wall": [33, 33, 255],
+    "pellet": [255, 184, 174],
+    "door": [255, 184, 255]
+  },
+  "dark": {
+    "name": "Dark Mode",
+    "description": "Dark neon style",
+    "cost": 80,
+    "background": [8, 8, 18],
+    "wall": [0, 220, 255],
+    "pellet": [255, 255, 100],
+    "door": [180, 80, 255]
+  },
+  "neon": {
+    "name": "Neon",
+    "description": "Bright glowing colors",
+    "cost": 100,
+    "background": [5, 0, 20],
+    "wall": [255, 0, 255],
+    "pellet": [0, 255, 200],
+    "door": [255, 255, 0]
+  },
+  "halloween": {
+    "name": "Halloween",
+    "description": "Spooky orange & purple",
+    "cost": 90,
+    "background": [15, 5, 0],
+    "wall": [255, 120, 0],
+    "pellet": [200, 100, 255],
+    "door": [180, 50, 255]
+  },
+  "ocean": {
+    "name": "Ocean",
+    "description": "Cool blue tones",
+    "cost": 70,
+    "background": [0, 10, 30],
+    "wall": [0, 150, 255],
+    "pellet": [180, 255, 255],
+    "door": [100, 200, 255]
+  },
+  "forest": {
+    "name": "Forest",
+    "description": "Green nature theme",
+    "cost": 70,
+    "background": [5, 15, 5],
+    "wall": [40, 180, 60],
+    "pellet": [200, 255, 150],
+    "door": [100, 220, 100]
+  }
+}

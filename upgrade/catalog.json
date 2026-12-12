@@ -1,0 +1,32 @@
+{
+  "extra_life": {
+    "name": "Extra Life",
+    "description": "Start with +1 life",
+    "cost": 50
+  },
+  "longer_power": {
+    "name": "Longer Power",
+    "description": "Power pellets last longer",
+    "cost": 60
+  },
+  "ghost_bounty": {
+    "name": "Ghost Bounty",
+    "description": "More points for eating ghosts",
+    "cost": 70
+  },
+  "speed_boost": {
+    "name": "Speed Boost",
+    "description": "Pac-Man moves faster",
+    "cost": 80
+  },
+  "slow_ghosts": {
+    "name": "Slow Ghosts",
+    "description": "Ghosts move slower",
+    "cost": 80
+  },
+  "starting_power": {
+    "name": "Starting Power",
+    "description": "Begin already powered up",
+    "cost": 100
+  }
+}
